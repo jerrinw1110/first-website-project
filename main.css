@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Helvetica Neue, Arial, Helvetica, sans-serif;
+    background-color: #f8f5f2;
+}
+
+header {
+    background-color: #877f7d;
+    color: #d9dad8;
+    padding: 20px;
+    display: flex;
+    justify-content: flex-end;
+    text-decoration: none;
+    align-items: center;
+}
+
+#site-main-link {
+    padding: 0px 10px;
+    margin-right: auto;
+}
+
+#site-main-link a {
+    text-decoration: none;
+    color: white;
+    align-items: center;
+}
+
+#site-title {
+    font-size: 36px;
+}
+
+nav {
+    display: flex;
+    flex: row;
+}
+
+.nav-links li {
+    display: inline-block;
+    padding: 0px 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+}
+
+#about-me {
+    color: gray;
+    padding: 20px 50px;
+}
+
+a:hover {
+    cursor: pointer;
+}
+
+.title {
+    padding: 20px;
+}
